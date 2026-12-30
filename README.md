@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Multifate: BaZi, ZiWei (Zi Wei Dou Shu) & Chinese Astrology MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Multifate provides AI-powered Chinese astrology services, offering free BaZi, Zi Wei Dou Shu, I Ching, and tarot chart readings without sign‑in. Users can obtain dual‑system AI readings starting at $4.99, with detailed forecasts for 2027. The platform combines traditional Chinese metaphysics with modern AI to deliver personalized insights.
 
-**Areas:** Company
+**Areas:** Astrology · Divination · Chinese Astrology · Tarot · AI Reading · Personal Forecast · Compatibility
 
 ## Multifate on APIs.io
 
@@ -74,19 +74,82 @@ Everything profiled for Multifate is published on APIs.io rather than in this re
 
 ### APIs (1)
 
-- Multifate API — API for Multifate's BaZi, ZiWei and Chinese Astrology services
+- [Multifate API](https://apis.io/apis/multifate-com/multifate-api/) — API for Multifate's BaZi, ZiWei and Chinese Astrology services
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Multifate Domain Security](https://apis.io/security/multifate-com/multifate-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Multifate Plans Pricing](https://apis.io/plans/multifate-com/multifate-com-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://multifate.com/)
+- [Documentation](https://multifate.com/guides)
+- [Pricing](https://multifate.com/pricing)
+- [Support](https://multifate.com/settings/help)
+- [Terms of service](https://multifate.com/terms-of-service)
+- [Privacy policy](https://multifate.com/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/multifate-com/](https://apis.io/providers/multifate-com/).
+**Kin Score 17.8** — emerging · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 63.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 14.3 |
+| Access clarity | 48.5 |
+
+**Agent readiness 5.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/multifate-com/](https://apis.io/providers/multifate-com/).
 
 ## How this profile is made
 
